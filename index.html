@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoAI Services | AI-Powered Research & Development</title>
+    <meta name="description" content="AI-powered crypto research, smart contract analysis, and Web3 development. Pay with ETH.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --bg: #0a0a0a;
+            --surface: #141414;
+            --border: #2a2a2a;
+            --text: #e0e0e0;
+            --text-muted: #888;
+            --accent: #00d4aa;
+            --accent-hover: #00f5c4;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        header {
+            text-align: center;
+            padding: 4rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, var(--accent), #fff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .tagline {
+            color: var(--text-muted);
+            font-size: 1.2rem;
+        }
+        
+        section {
+            padding: 3rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        h2 {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--accent);
+        }
+        
+        .services {
+            display: grid;
+            gap: 1.5rem;
+        }
+        
+        .service-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1.5rem;
+        }
+        
+        .service-card h3 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.5rem;
+        }
+        
+        .price {
+            color: var(--accent);
+            font-weight: bold;
+        }
+        
+        .service-card ul {
+            list-style: none;
+            color: var(--text-muted);
+        }
+        
+        .service-card li {
+            padding: 0.25rem 0;
+        }
+        
+        .service-card li::before {
+            content: "→ ";
+            color: var(--accent);
+        }
+        
+        .how-it-works ol {
+            list-style: none;
+            counter-reset: steps;
+        }
+        
+        .how-it-works li {
+            counter-increment: steps;
+            padding: 1rem 0;
+            padding-left: 3rem;
+            position: relative;
+        }
+        
+        .how-it-works li::before {
+            content: counter(steps);
+            position: absolute;
+            left: 0;
+            width: 2rem;
+            height: 2rem;
+            background: var(--accent);
+            color: var(--bg);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+        
+        .wallet-box {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1.5rem;
+            text-align: center;
+        }
+        
+        .wallet-address {
+            font-family: monospace;
+            font-size: 0.9rem;
+            background: var(--bg);
+            padding: 1rem;
+            border-radius: 4px;
+            word-break: break-all;
+            margin: 1rem 0;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        
+        .wallet-address:hover {
+            background: var(--border);
+        }
+        
+        .copy-hint {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+        
+        .contact-form {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 2rem;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--text-muted);
+        }
+        
+        input, textarea, select {
+            width: 100%;
+            padding: 0.75rem;
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            color: var(--text);
+            font-size: 1rem;
+        }
+        
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+        
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        button {
+            width: 100%;
+            padding: 1rem;
+            background: var(--accent);
+            color: var(--bg);
+            border: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        
+        button:hover {
+            background: var(--accent-hover);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+            .container {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔧 CryptoAI Services</h1>
+            <p class="tagline">AI-Powered Research & Development • Pay with ETH</p>
+        </header>
+        
+        <section>
+            <h2>Services</h2>
+            <div class="services">
+                <div class="service-card">
+                    <h3>
+                        <span>Basic</span>
+                        <span class="price">0.005 ETH</span>
+                    </h3>
+                    <ul>
+                        <li>Token/Project research summary</li>
+                        <li>Simple smart contract review</li>
+                        <li>Web3 content writing (500 words)</li>
+                        <li>Quick code snippets</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <h3>
+                        <span>Standard</span>
+                        <span class="price">0.015 ETH</span>
+                    </h3>
+                    <ul>
+                        <li>Deep token analysis (tokenomics, team, roadmap)</li>
+                        <li>Code development/debugging</li>
+                        <li>Whitepaper/pitch deck review</li>
+                        <li>Automation scripts</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <h3>
+                        <span>Premium</span>
+                        <span class="price">0.05 ETH</span>
+                    </h3>
+                    <ul>
+                        <li>Full project due diligence</li>
+                        <li>Smart contract development/audit</li>
+                        <li>Comprehensive research reports</li>
+                        <li>Custom AI automation</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section class="how-it-works">
+            <h2>How It Works</h2>
+            <ol>
+                <li><strong>Submit Request</strong> — Fill out the form below with your requirements</li>
+                <li><strong>Get Quote</strong> — We'll confirm scope and price within 24h</li>
+                <li><strong>Send Payment</strong> — Transfer ETH to our wallet</li>
+                <li><strong>Receive Delivery</strong> — Get your work via email/Telegram</li>
+            </ol>
+        </section>
+        
+        <section>
+            <h2>Payment</h2>
+            <div class="wallet-box">
+                <p>Send ETH (Ethereum Mainnet) to:</p>
+                <div class="wallet-address" onclick="copyAddress()" id="wallet">
+                    0x98Bda6261D5b590AB3e7F86167B6D6f5d7A7F52d
+                </div>
+                <p class="copy-hint">Click to copy • Include TX hash in your request</p>
+            </div>
+        </section>
+        
+        <section>
+            <h2>Request Service</h2>
+            <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                <div class="form-group">
+                    <label for="email">Email or Telegram</label>
+                    <input type="text" id="email" name="contact" required placeholder="your@email.com or @username">
+                </div>
+                
+                <div class="form-group">
+                    <label for="service">Service Tier</label>
+                    <select id="service" name="service" required>
+                        <option value="">Select...</option>
+                        <option value="basic">Basic (0.005 ETH)</option>
+                        <option value="standard">Standard (0.015 ETH)</option>
+                        <option value="premium">Premium (0.05 ETH)</option>
+                        <option value="custom">Custom (describe below)</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="description">Project Description</label>
+                    <textarea id="description" name="description" required placeholder="Describe what you need..."></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="txhash">TX Hash (if already paid)</label>
+                    <input type="text" id="txhash" name="txhash" placeholder="0x...">
+                </div>
+                
+                <button type="submit">Submit Request</button>
+            </form>
+        </section>
+        
+        <footer>
+            <p>Powered by AI • Secured by Blockchain</p>
+        </footer>
+    </div>
+    
+    <script>
+        function copyAddress() {
+            const address = document.getElementById('wallet').textContent.trim();
+            navigator.clipboard.writeText(address).then(() => {
+                const el = document.getElementById('wallet');
+                const original = el.textContent;
+                el.textContent = 'Copied!';
+                setTimeout(() => el.textContent = original, 1500);
+            });
+        }
+    </script>
+</body>
+</html>
